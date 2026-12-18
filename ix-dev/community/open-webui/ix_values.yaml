@@ -1,16 +1,16 @@
 images:
   image:
     repository: ghcr.io/open-webui/open-webui
-    tag: "v0.14.2@sha256:61c582c36a63cc69b43787a596a026882df69a110bb3d0a51ce34a707f62ab2e"
+    tag: "v0.14.3@sha256:2d24491fbd95f0a331d7e24ea1a12d9e88f50eaa0bc6fbe1f02d35d599367b7d"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"
   ollama_image:
     repository: ghcr.io/open-webui/open-webui
-    tag: "v0.14.2-ollama@sha256:8ad102128547e9cd3d20680db305e768c551896a165998d0dfaf8e711e97fb12"
+    tag: "v0.14.3-ollama@sha256:28cbd0fafa2c447709b387c262dd99c0c62739cd46f648f2b0508bee82986b1b"
   cuda_image:
     repository: ghcr.io/open-webui/open-webui
-    tag: "v0.14.2-cuda@sha256:51f517023dc4f18158ce0bc07fc90a2b02deadf50fb39ccf37a39adb2452636a"
+    tag: "v0.14.3-cuda@sha256:4c18eada9c3d17365fecd94734e213829e35d304462fc3797e097949b40ce787"
   redis_image:
     repository: ghcr.io/valkey-io/valkey
     tag: "9.2.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91"
